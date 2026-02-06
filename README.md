@@ -27,8 +27,9 @@ Sou um desenvolvedor focado em criar soluções automatizadas e garantir a integ
 ### 📊 Estatísticas do GitHub
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=astronnng&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="Estatísticas do Alexandre" height="180px">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=astronnng&layout=compact&langs_count=7&theme=tokyonight" alt="Linguagens mais usadas" height="180px">
+  <img src="https://github-readme-stats.vercel.app/api?username=astronnng&show_icons=true&theme=dark" alt="Estatísticas do Alexandre" width="400">
+  <br>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=astronnng&layout=compact&theme=dark" alt="Linguagens mais usadas" width="400">
 </p>
 
 ---
