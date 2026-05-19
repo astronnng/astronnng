@@ -1,4 +1,4 @@
-# Olá, eu sou o Alexandre (astronnng)
+# Olá, eu sou o Alexandre (astronnng) 👋
 
 ## Bot Developer | Automação | APIs | Python, JavaScript e TypeScript
 
@@ -8,7 +8,7 @@ Também tenho experiência com administração e segurança de dados em ambiente
 
 ---
 
-### Minha Stack Tecnológica
+### 🛠️ Minha Stack Tecnológica
 
 - **Linguagens:** Python, JavaScript, TypeScript, SQL e PowerShell.
 - **Back-end e APIs:** Node.js, APIs REST, automações e integrações entre sistemas.
@@ -17,7 +17,7 @@ Também tenho experiência com administração e segurança de dados em ambiente
 
 ---
 
-### Projetos em Destaque
+### 🚀 Projetos em Destaque
 
 | Projeto | Descrição | Tech |
 | :--- | :--- | :--- |
@@ -29,7 +29,7 @@ Também tenho experiência com administração e segurança de dados em ambiente
 
 ---
 
-### Estatísticas do GitHub
+### 📊 Estatísticas do GitHub
 
 <p align="left">
   <img src="https://github-readme-stats.vercel.app/api?username=astronnng&show_icons=true&theme=dark&hide_border=true" alt="Estatísticas do Alexandre" width="400">
@@ -39,7 +39,7 @@ Também tenho experiência com administração e segurança de dados em ambiente
 
 ---
 
-### Vamos nos conectar?
+### 📫 Vamos nos conectar?
 
 <p align="left">
 <a href="https://www.linkedin.com/in/alexandre-botare-8a1514185/" target="blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
